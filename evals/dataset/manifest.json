@@ -1,0 +1,728 @@
+{
+  "version": "0.1.0",
+  "description": "30 synthetic fictional Argentine commercial documents (10 remitos, 10 facturas, 10 vales de combustible). Contains zero real data.",
+  "generatedAt": "2026-12-20T00:00:00.000Z",
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "doc-01",
+      "filename": "doc-01.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "remito",
+        "numero": "0001-00001001",
+        "proveedor": "Insumos del Sur S.A. (Ficticio)",
+        "cuit": "30-99000137-1",
+        "fecha": "2026-01-01",
+        "items": [
+          {
+            "producto": "Semilla Soja Bolsa 40kg",
+            "cantidad": 2,
+            "precio_unitario": 42500,
+            "subtotal": 85000
+          }
+        ],
+        "total": 85000
+      }
+    },
+    {
+      "id": "doc-02",
+      "filename": "doc-02.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "factura",
+        "numero": "0002-00001002",
+        "proveedor": "Semillas Pampanas S.R.L. (Ficticio)",
+        "cuit": "20-99000274-7",
+        "fecha": "2026-02-04",
+        "items": [
+          {
+            "producto": "Alquiler de Tolva (dia)",
+            "cantidad": 3,
+            "precio_unitario": 95000,
+            "subtotal": 285000
+          },
+          {
+            "producto": "Analisis de Suelo Laboratorio",
+            "cantidad": 4,
+            "precio_unitario": 28000,
+            "subtotal": 112000
+          }
+        ],
+        "total": 397000
+      }
+    },
+    {
+      "id": "doc-03",
+      "filename": "doc-03.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "vale_combustible",
+        "numero": "0003-00001003",
+        "proveedor": "Agroservicios Horizonte S.A. (Ficticio)",
+        "cuit": "30-99000411-7",
+        "fecha": "2026-03-07",
+        "items": [
+          {
+            "producto": "Nafta Super (litros)",
+            "cantidad": 80,
+            "precio_unitario": 1180,
+            "subtotal": 94400
+          }
+        ],
+        "total": 94400
+      }
+    },
+    {
+      "id": "doc-04",
+      "filename": "doc-04.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "remito",
+        "numero": "0001-00001004",
+        "proveedor": "Estacion Ruta 9 S.R.L. (Ficticio)",
+        "cuit": "20-99000548-7",
+        "fecha": "2026-04-10",
+        "items": [
+          {
+            "producto": "Fertilizante Fosfatado 50kg",
+            "cantidad": 5,
+            "precio_unitario": 36200,
+            "subtotal": 181000
+          },
+          {
+            "producto": "Semilla Soja Bolsa 40kg",
+            "cantidad": 6,
+            "precio_unitario": 42500,
+            "subtotal": 255000
+          }
+        ],
+        "total": 436000
+      }
+    },
+    {
+      "id": "doc-05",
+      "filename": "doc-05.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "factura",
+        "numero": "0002-00001005",
+        "proveedor": "Cooperativa El Trebol Demo (Ficticio)",
+        "cuit": "30-99000685-3",
+        "fecha": "2026-05-13",
+        "items": [
+          {
+            "producto": "Servicio de Pulverizacion (ha)",
+            "cantidad": 6,
+            "precio_unitario": 14500,
+            "subtotal": 87000
+          }
+        ],
+        "total": 87000
+      }
+    },
+    {
+      "id": "doc-06",
+      "filename": "doc-06.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "vale_combustible",
+        "numero": "0003-00001006",
+        "proveedor": "Fertilizantes Litoral S.A. (Ficticio)",
+        "cuit": "20-99000822-2",
+        "fecha": "2026-06-16",
+        "items": [
+          {
+            "producto": "Gasoil Grado 3 (litros)",
+            "cantidad": 125,
+            "precio_unitario": 1490,
+            "subtotal": 186250
+          },
+          {
+            "producto": "Nafta Super (litros)",
+            "cantidad": 125,
+            "precio_unitario": 1180,
+            "subtotal": 147500
+          }
+        ],
+        "total": 333750
+      }
+    },
+    {
+      "id": "doc-07",
+      "filename": "doc-07.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "remito",
+        "numero": "0001-00001007",
+        "proveedor": "Combustibles del Valle S.R.L. (Ficticio)",
+        "cuit": "30-99000959-3",
+        "fecha": "2026-07-19",
+        "items": [
+          {
+            "producto": "Glifosato Bidon 20L",
+            "cantidad": 8,
+            "precio_unitario": 89400,
+            "subtotal": 715200
+          }
+        ],
+        "total": 715200
+      }
+    },
+    {
+      "id": "doc-08",
+      "filename": "doc-08.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "factura",
+        "numero": "0002-00001008",
+        "proveedor": "Maquinaria Norte Demo S.A. (Ficticio)",
+        "cuit": "20-99001096-0",
+        "fecha": "2026-08-22",
+        "items": [
+          {
+            "producto": "Flete Rural Corta Distancia (km)",
+            "cantidad": 9,
+            "precio_unitario": 2400,
+            "subtotal": 21600
+          },
+          {
+            "producto": "Servicio de Pulverizacion (ha)",
+            "cantidad": 2,
+            "precio_unitario": 14500,
+            "subtotal": 29000
+          }
+        ],
+        "total": 50600
+      }
+    },
+    {
+      "id": "doc-09",
+      "filename": "doc-09.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "vale_combustible",
+        "numero": "0003-00001009",
+        "proveedor": "Distribuidora Campo Verde S.R.L. (Ficticio)",
+        "cuit": "30-99001233-0",
+        "fecha": "2026-09-25",
+        "items": [
+          {
+            "producto": "Gasoil Grado 2 (litros)",
+            "cantidad": 170,
+            "precio_unitario": 1280,
+            "subtotal": 217600
+          }
+        ],
+        "total": 217600
+      }
+    },
+    {
+      "id": "doc-10",
+      "filename": "doc-10.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "remito",
+        "numero": "0001-00001010",
+        "proveedor": "Soluciones Agricolas Prueba S.A. (Ficticio)",
+        "cuit": "20-99001370-6",
+        "fecha": "2026-10-01",
+        "items": [
+          {
+            "producto": "Urea Granulada Bolsa 50kg",
+            "cantidad": 3,
+            "precio_unitario": 31800,
+            "subtotal": 95400
+          },
+          {
+            "producto": "Glifosato Bidon 20L",
+            "cantidad": 4,
+            "precio_unitario": 89400,
+            "subtotal": 357600
+          }
+        ],
+        "total": 453000
+      }
+    },
+    {
+      "id": "doc-11",
+      "filename": "doc-11.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "factura",
+        "numero": "0002-00001011",
+        "proveedor": "Insumos del Sur S.A. (Ficticio)",
+        "cuit": "30-99001507-0",
+        "fecha": "2026-11-04",
+        "items": [
+          {
+            "producto": "Analisis de Suelo Laboratorio",
+            "cantidad": 4,
+            "precio_unitario": 28000,
+            "subtotal": 112000
+          }
+        ],
+        "total": 112000
+      }
+    },
+    {
+      "id": "doc-12",
+      "filename": "doc-12.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "vale_combustible",
+        "numero": "0003-00001012",
+        "proveedor": "Semillas Pampanas S.R.L. (Ficticio)",
+        "cuit": "20-99001644-6",
+        "fecha": "2026-12-07",
+        "items": [
+          {
+            "producto": "Lubricante Hidraulico 20L",
+            "cantidad": 65,
+            "precio_unitario": 64500,
+            "subtotal": 4192500
+          },
+          {
+            "producto": "Gasoil Grado 2 (litros)",
+            "cantidad": 65,
+            "precio_unitario": 1280,
+            "subtotal": 83200
+          }
+        ],
+        "total": 4275700
+      }
+    },
+    {
+      "id": "doc-13",
+      "filename": "doc-13.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "remito",
+        "numero": "0001-00001013",
+        "proveedor": "Agroservicios Horizonte S.A. (Ficticio)",
+        "cuit": "30-99001781-2",
+        "fecha": "2026-01-10",
+        "items": [
+          {
+            "producto": "Semilla Soja Bolsa 40kg",
+            "cantidad": 6,
+            "precio_unitario": 42500,
+            "subtotal": 255000
+          }
+        ],
+        "total": 255000
+      }
+    },
+    {
+      "id": "doc-14",
+      "filename": "doc-14.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "factura",
+        "numero": "0002-00001014",
+        "proveedor": "Estacion Ruta 9 S.R.L. (Ficticio)",
+        "cuit": "20-99001918-6",
+        "fecha": "2026-02-13",
+        "items": [
+          {
+            "producto": "Alquiler de Tolva (dia)",
+            "cantidad": 7,
+            "precio_unitario": 95000,
+            "subtotal": 665000
+          },
+          {
+            "producto": "Analisis de Suelo Laboratorio",
+            "cantidad": 8,
+            "precio_unitario": 28000,
+            "subtotal": 224000
+          }
+        ],
+        "total": 889000
+      }
+    },
+    {
+      "id": "doc-15",
+      "filename": "doc-15.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "vale_combustible",
+        "numero": "0003-00001015",
+        "proveedor": "Cooperativa El Trebol Demo (Ficticio)",
+        "cuit": "30-99002055-4",
+        "fecha": "2026-03-16",
+        "items": [
+          {
+            "producto": "Nafta Super (litros)",
+            "cantidad": 110,
+            "precio_unitario": 1180,
+            "subtotal": 129800
+          }
+        ],
+        "total": 129800
+      }
+    },
+    {
+      "id": "doc-16",
+      "filename": "doc-16.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "remito",
+        "numero": "0001-00001016",
+        "proveedor": "Fertilizantes Litoral S.A. (Ficticio)",
+        "cuit": "23-99002192-9",
+        "fecha": "2026-04-19",
+        "items": [
+          {
+            "producto": "Fertilizante Fosfatado 50kg",
+            "cantidad": 9,
+            "precio_unitario": 36200,
+            "subtotal": 325800
+          },
+          {
+            "producto": "Semilla Soja Bolsa 40kg",
+            "cantidad": 2,
+            "precio_unitario": 42500,
+            "subtotal": 85000
+          }
+        ],
+        "total": 410800
+      }
+    },
+    {
+      "id": "doc-17",
+      "filename": "doc-17.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "factura",
+        "numero": "0002-00001017",
+        "proveedor": "Combustibles del Valle S.R.L. (Ficticio)",
+        "cuit": "30-99002329-4",
+        "fecha": "2026-05-22",
+        "items": [
+          {
+            "producto": "Servicio de Pulverizacion (ha)",
+            "cantidad": 2,
+            "precio_unitario": 14500,
+            "subtotal": 29000
+          }
+        ],
+        "total": 29000
+      }
+    },
+    {
+      "id": "doc-18",
+      "filename": "doc-18.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "vale_combustible",
+        "numero": "0003-00001018",
+        "proveedor": "Maquinaria Norte Demo S.A. (Ficticio)",
+        "cuit": "23-99002466-9",
+        "fecha": "2026-06-25",
+        "items": [
+          {
+            "producto": "Gasoil Grado 3 (litros)",
+            "cantidad": 155,
+            "precio_unitario": 1490,
+            "subtotal": 230950
+          },
+          {
+            "producto": "Nafta Super (litros)",
+            "cantidad": 155,
+            "precio_unitario": 1180,
+            "subtotal": 182900
+          }
+        ],
+        "total": 413850
+      }
+    },
+    {
+      "id": "doc-19",
+      "filename": "doc-19.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "remito",
+        "numero": "0001-00001019",
+        "proveedor": "Distribuidora Campo Verde S.R.L. (Ficticio)",
+        "cuit": "33-99002603-9",
+        "fecha": "2026-07-01",
+        "items": [
+          {
+            "producto": "Glifosato Bidon 20L",
+            "cantidad": 4,
+            "precio_unitario": 89400,
+            "subtotal": 357600
+          }
+        ],
+        "total": 357600
+      }
+    },
+    {
+      "id": "doc-20",
+      "filename": "doc-20.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "factura",
+        "numero": "0002-00001020",
+        "proveedor": "Soluciones Agricolas Prueba S.A. (Ficticio)",
+        "cuit": "20-99002740-5",
+        "fecha": "2026-08-04",
+        "items": [
+          {
+            "producto": "Flete Rural Corta Distancia (km)",
+            "cantidad": 5,
+            "precio_unitario": 2400,
+            "subtotal": 12000
+          },
+          {
+            "producto": "Servicio de Pulverizacion (ha)",
+            "cantidad": 6,
+            "precio_unitario": 14500,
+            "subtotal": 87000
+          }
+        ],
+        "total": 99000
+      }
+    },
+    {
+      "id": "doc-21",
+      "filename": "doc-21.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "vale_combustible",
+        "numero": "0003-00001021",
+        "proveedor": "Insumos del Sur S.A. (Ficticio)",
+        "cuit": "30-99002877-6",
+        "fecha": "2026-09-07",
+        "items": [
+          {
+            "producto": "Gasoil Grado 2 (litros)",
+            "cantidad": 50,
+            "precio_unitario": 1280,
+            "subtotal": 64000
+          }
+        ],
+        "total": 64000
+      }
+    },
+    {
+      "id": "doc-22",
+      "filename": "doc-22.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "remito",
+        "numero": "0001-00001022",
+        "proveedor": "Semillas Pampanas S.R.L. (Ficticio)",
+        "cuit": "20-99003014-7",
+        "fecha": "2026-10-10",
+        "items": [
+          {
+            "producto": "Urea Granulada Bolsa 50kg",
+            "cantidad": 7,
+            "precio_unitario": 31800,
+            "subtotal": 222600
+          },
+          {
+            "producto": "Glifosato Bidon 20L",
+            "cantidad": 8,
+            "precio_unitario": 89400,
+            "subtotal": 715200
+          }
+        ],
+        "total": 937800
+      }
+    },
+    {
+      "id": "doc-23",
+      "filename": "doc-23.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "factura",
+        "numero": "0002-00001023",
+        "proveedor": "Agroservicios Horizonte S.A. (Ficticio)",
+        "cuit": "30-99003151-3",
+        "fecha": "2026-11-13",
+        "items": [
+          {
+            "producto": "Analisis de Suelo Laboratorio",
+            "cantidad": 8,
+            "precio_unitario": 28000,
+            "subtotal": 224000
+          }
+        ],
+        "total": 224000
+      }
+    },
+    {
+      "id": "doc-24",
+      "filename": "doc-24.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "vale_combustible",
+        "numero": "0003-00001024",
+        "proveedor": "Estacion Ruta 9 S.R.L. (Ficticio)",
+        "cuit": "20-99003288-3",
+        "fecha": "2026-12-16",
+        "items": [
+          {
+            "producto": "Lubricante Hidraulico 20L",
+            "cantidad": 95,
+            "precio_unitario": 64500,
+            "subtotal": 6127500
+          },
+          {
+            "producto": "Gasoil Grado 2 (litros)",
+            "cantidad": 95,
+            "precio_unitario": 1280,
+            "subtotal": 121600
+          }
+        ],
+        "total": 6249100
+      }
+    },
+    {
+      "id": "doc-25",
+      "filename": "doc-25.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "remito",
+        "numero": "0001-00001025",
+        "proveedor": "Cooperativa El Trebol Demo (Ficticio)",
+        "cuit": "30-99003425-3",
+        "fecha": "2026-01-19",
+        "items": [
+          {
+            "producto": "Semilla Soja Bolsa 40kg",
+            "cantidad": 2,
+            "precio_unitario": 42500,
+            "subtotal": 85000
+          }
+        ],
+        "total": 85000
+      }
+    },
+    {
+      "id": "doc-26",
+      "filename": "doc-26.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "factura",
+        "numero": "0002-00001026",
+        "proveedor": "Fertilizantes Litoral S.A. (Ficticio)",
+        "cuit": "20-99003562-9",
+        "fecha": "2026-02-22",
+        "items": [
+          {
+            "producto": "Alquiler de Tolva (dia)",
+            "cantidad": 3,
+            "precio_unitario": 95000,
+            "subtotal": 285000
+          },
+          {
+            "producto": "Analisis de Suelo Laboratorio",
+            "cantidad": 4,
+            "precio_unitario": 28000,
+            "subtotal": 112000
+          }
+        ],
+        "total": 397000
+      }
+    },
+    {
+      "id": "doc-27",
+      "filename": "doc-27.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "vale_combustible",
+        "numero": "0003-00001027",
+        "proveedor": "Combustibles del Valle S.R.L. (Ficticio)",
+        "cuit": "33-99003699-9",
+        "fecha": "2026-03-25",
+        "items": [
+          {
+            "producto": "Nafta Super (litros)",
+            "cantidad": 140,
+            "precio_unitario": 1180,
+            "subtotal": 165200
+          }
+        ],
+        "total": 165200
+      }
+    },
+    {
+      "id": "doc-28",
+      "filename": "doc-28.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "remito",
+        "numero": "0001-00001028",
+        "proveedor": "Maquinaria Norte Demo S.A. (Ficticio)",
+        "cuit": "20-99003836-9",
+        "fecha": "2026-04-01",
+        "items": [
+          {
+            "producto": "Fertilizante Fosfatado 50kg",
+            "cantidad": 5,
+            "precio_unitario": 36200,
+            "subtotal": 181000
+          },
+          {
+            "producto": "Semilla Soja Bolsa 40kg",
+            "cantidad": 6,
+            "precio_unitario": 42500,
+            "subtotal": 255000
+          }
+        ],
+        "total": 436000
+      }
+    },
+    {
+      "id": "doc-29",
+      "filename": "doc-29.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "factura",
+        "numero": "0002-00001029",
+        "proveedor": "Distribuidora Campo Verde S.R.L. (Ficticio)",
+        "cuit": "30-99003973-5",
+        "fecha": "2026-05-04",
+        "items": [
+          {
+            "producto": "Servicio de Pulverizacion (ha)",
+            "cantidad": 6,
+            "precio_unitario": 14500,
+            "subtotal": 87000
+          }
+        ],
+        "total": 87000
+      }
+    },
+    {
+      "id": "doc-30",
+      "filename": "doc-30.pdf",
+      "mimeType": "application/pdf",
+      "expected": {
+        "tipo": "vale_combustible",
+        "numero": "0003-00001030",
+        "proveedor": "Soluciones Agricolas Prueba S.A. (Ficticio)",
+        "cuit": "20-99004110-6",
+        "fecha": "2026-06-07",
+        "items": [
+          {
+            "producto": "Gasoil Grado 3 (litros)",
+            "cantidad": 185,
+            "precio_unitario": 1490,
+            "subtotal": 275650
+          },
+          {
+            "producto": "Nafta Super (litros)",
+            "cantidad": 185,
+            "precio_unitario": 1180,
+            "subtotal": 218300
+          }
+        ],
+        "total": 493950
+      }
+    }
+  ]
+}

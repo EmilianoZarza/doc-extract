@@ -1,0 +1,87 @@
+{
+  "version": "0.1.0",
+  "provider": "mock",
+  "model": "mock-eval-v0.1.0",
+  "datasetVersion": "0.1.0",
+  "summary": {
+    "totalCases": 30,
+    "succeededCases": 30,
+    "failedCases": 0,
+    "overallExactMatchRate": 0.9916666666666667,
+    "avgConfidence": 98,
+    "avgLatencyMs": 0.5313333333333332,
+    "avgAttempts": 1
+  },
+  "fields": [
+    {
+      "field": "tipo",
+      "count": 30,
+      "exactMatchCount": 30,
+      "exactMatchRate": 1,
+      "avgStringSimilarity": 1
+    },
+    {
+      "field": "numero",
+      "count": 30,
+      "exactMatchCount": 30,
+      "exactMatchRate": 1,
+      "avgStringSimilarity": 1
+    },
+    {
+      "field": "proveedor",
+      "count": 30,
+      "exactMatchCount": 29,
+      "exactMatchRate": 0.9666666666666667,
+      "avgStringSimilarity": 0.9971428571428571
+    },
+    {
+      "field": "cuit",
+      "count": 30,
+      "exactMatchCount": 30,
+      "exactMatchRate": 1,
+      "avgStringSimilarity": 1
+    },
+    {
+      "field": "fecha",
+      "count": 30,
+      "exactMatchCount": 29,
+      "exactMatchRate": 0.9666666666666667,
+      "avgStringSimilarity": 0.9666666666666667
+    },
+    {
+      "field": "items.producto",
+      "count": 45,
+      "exactMatchCount": 45,
+      "exactMatchRate": 1,
+      "avgStringSimilarity": 1
+    },
+    {
+      "field": "items.cantidad",
+      "count": 45,
+      "exactMatchCount": 45,
+      "exactMatchRate": 1,
+      "avgNumericRelativeError": 0
+    },
+    {
+      "field": "items.precio_unitario",
+      "count": 45,
+      "exactMatchCount": 45,
+      "exactMatchRate": 1,
+      "avgNumericRelativeError": 0
+    },
+    {
+      "field": "items.subtotal",
+      "count": 45,
+      "exactMatchCount": 44,
+      "exactMatchRate": 0.9777777777777777,
+      "avgNumericRelativeError": 0.000004340277777777778
+    },
+    {
+      "field": "total",
+      "count": 30,
+      "exactMatchCount": 30,
+      "exactMatchRate": 1,
+      "avgNumericRelativeError": 0
+    }
+  ]
+}
