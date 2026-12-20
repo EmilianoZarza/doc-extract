@@ -1,0 +1,81 @@
+{
+  "name": "doc-extract",
+  "version": "0.1.0",
+  "description": "Structured document extraction with Zod schemas, pluggable AI providers, deterministic business validators, confidence scoring, and evaluation suites.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Emiliano Zarza",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EmilianoZarza/doc-extract.git"
+  },
+  "homepage": "https://github.com/EmilianoZarza/doc-extract#readme",
+  "bugs": {
+    "url": "https://github.com/EmilianoZarza/doc-extract/issues"
+  },
+  "keywords": [
+    "document-extraction",
+    "structured-output",
+    "zod",
+    "gemini",
+    "evals",
+    "ocr",
+    "typescript",
+    "cuit"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./providers/gemini": {
+      "types": "./dist/providers/gemini.d.ts",
+      "import": "./dist/providers/gemini.js",
+      "require": "./dist/providers/gemini.cjs"
+    },
+    "./providers/mock": {
+      "types": "./dist/providers/mock.d.ts",
+      "import": "./dist/providers/mock.js",
+      "require": "./dist/providers/mock.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval": "tsx evals/run.ts",
+    "eval:generate": "tsx evals/generate-dataset.ts"
+  },
+  "dependencies": {
+    "zod": "^4.0.0"
+  },
+  "peerDependencies": {
+    "@google/genai": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@google/genai": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@google/genai": "^3.12.0",
+    "@types/node": "^22.0.0",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
